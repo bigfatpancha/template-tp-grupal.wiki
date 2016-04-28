@@ -23,6 +23,6 @@ Se analizó el problema, buscando determinados comportamientos en común a todos
 
 ## Patrones empleados en la Solución
 
-* Factory Method
-* Singleton
-* Builder
+* Factory Method (Para crear la familia de juegos, ya que todos tienen cosas en comun)
+* Singleton (La interaccion entre el usuario y el server se maneja por clases de instancia unica)
+* Builder (La creacion de un engine se realiza por pasos)
